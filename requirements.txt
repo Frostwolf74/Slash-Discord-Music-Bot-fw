@@ -15,3 +15,6 @@ PyNaCl
 python-dotenv
 yarl
 yt-dlp
+yt-dlp-ejs
+davey
+requests
