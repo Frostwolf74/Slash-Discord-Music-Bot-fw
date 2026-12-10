@@ -30,7 +30,7 @@ class YTDLInterface:
         Performs a quick scrape-based search for a provided query.
     """
     retrieve_options = {
-        'format': 'bestaudio/best',
+        'format': '140',
         'audioformat': 'mp3',
         'nocheckcertificate': True,
         'ignoreerrors': False,
@@ -46,7 +46,7 @@ class YTDLInterface:
     }
 
     scrape_options = {
-        'format': 'bestaudio/best',
+        'format': '140',
         'audioformat': 'mp3',
         'nocheckcertificate': True,
         'ignoreerrors': False,
@@ -63,7 +63,7 @@ class YTDLInterface:
     skim_playlist_options = {
         # Still include these for if someone decides
         # to put a song into /playlist, speeds things up
-        'format': 'bestaudio/best',
+        'format': '140',
         'audioformat': 'mp3',
         'nocheckcertificate': True,
         'ignoreerrors': False,
